@@ -35,14 +35,19 @@
 
 ## Projetos acadêmicos
 
-| Projeto | Descrição | Tecnologias |
-|---------|-----------|-------------|
+| Projeto | Descrição |
+|---------|-----------|
 | [Projetos Curso Técnico](https://github.com/Luzatti-alt/Tecnico) | Aprendizado inicial | — |
-| [Projeto Jornada 1º Semestre](https://github.com/Luzatti-alt/JA_primeiro_periodo) | Projeto da faculdade, 1º semestre | — |
-| [Projeto Jornada 2º Semestre](https://github.com/Luzatti-alt/JA_segundo_periodo) | Projeto da faculdade, 2º semestre | — |
+| [Projeto Jornada 1º Semestre](https://github.com/Luzatti-alt/JA_primeiro_periodo) | Projeto da faculdade, 1º semestre |
+| [Projeto Jornada 2º Semestre](https://github.com/Luzatti-alt/JA_segundo_periodo) | Projeto da faculdade, 2º semestre |
 
 ---
 
+---
+## Projetos pessoais
+
+A adicionar
+---
 ## stats
 
 <p>
