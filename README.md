@@ -43,11 +43,10 @@
 
 ---
 
----
 ## Projetos pessoais
 
 A adicionar
----
+
 ## stats
 
 <p>
